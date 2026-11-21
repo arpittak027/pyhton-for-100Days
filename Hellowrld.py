@@ -12,3 +12,17 @@
 # Use lowercase words with underscores for variable names, such as student_name.
 # Python works on Windows, macOS, Linux, and many other platforms.
 # Python is used for web development, AI, data analysis, automation, and more.
+
+print("hello world");
+
+# Creating variables
+name = "Arpit"  # Stores the text "Arpit" in a variable named name.
+age = 20  # Stores the whole number 20 in a variable named age.
+height = 5.8  # Stores the decimal number 5.8 in a variable named height.
+is_student = True  # Stores True (a Boolean value) in a variable named is_student.
+
+# Printing variables
+print("Name:", name)  # Prints the label "Name:" followed by the value of name.
+print("Age:", age)  # Prints the label "Age:" followed by the value of age.
+print("Height:", height)  # Prints the label "Height:" followed by the value of height.
+print("Student:", is_student)  # Prints the label "Student:" followed by the value of is_student.
