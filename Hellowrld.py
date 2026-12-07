@@ -25,4 +25,6 @@ is_student = True  # Stores True (a Boolean value) in a variable named is_studen
 print("Name:", name)  # Prints the label "Name:" followed by the value of name.
 print("Age:", age)  # Prints the label "Age:" followed by the value of age.
 print("Height:", height)  # Prints the label "Height:" followed by the value of height.
-print("Student:", is_student)  # Prints the label "Student:" followed by the value of is_student.
+print("Student:", is_student)  # Prints the label "Student:" followed by the value of is_student
+
+ 
